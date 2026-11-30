@@ -9,14 +9,6 @@
       "year": 2001,
       "description": "Harry descobre o mundo da magia e inicia seu primeiro ano em Hogwarts.",
       "poster": "videos/harry-potter-cover.jpg"
-    },
-    {
-      "id": "videos/videoplayback.mp4",
-      "video": "videos/videoplayback.mp4",
-      "title": "Vídeo de demonstração",
-      "type": "Vídeo",
-      "description": "Vídeo curto de demonstração da biblioteca.",
-      "poster": "videos/videoplayback-cover.jpg"
     }
   ]
 }
