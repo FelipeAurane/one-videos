@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "id": "movie-671",
+  "mediaId": "movie-671",
+  "mediaType": "movie",
+  "tmdbId": 671,
+  "title": "Harry Potter e a Pedra Filosofal",
+  "originalTitle": "Harry Potter and the Philosopher's Stone",
+  "year": 2001,
+  "description": "Harry Potter é um garoto órfão que vive infeliz com seus tios, os Dursley. Em seu aniversário de 11 anos ele recebe uma carta que mudará sua vida: um convite para ingressar em Hogwarts, uma Escola de Magia e Bruxaria.",
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura"
+    },
+    {
+      "id": 14,
+      "name": "Fantasia"
+    }
+  ],
+  "collection": null,
+  "brRating": "10",
+  "rating": 7.9,
+  "cast": [
+    {
+      "name": "Daniel Radcliffe",
+      "character": "Harry Potter",
+      "profilePath": "/uUFfo8RANo7tuckB6AZAnESne55.jpg"
+    },
+    {
+      "name": "Rupert Grint",
+      "character": "Ron Weasley",
+      "profilePath": "/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
+    },
+    {
+      "name": "Emma Watson",
+      "character": "Hermione Granger",
+      "profilePath": "/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
+    },
+    {
+      "name": "Richard Harris",
+      "character": "Albus Dumbledore",
+      "profilePath": "/oJIS8QUOCfLUhsfK7kROkLHVyJh.jpg"
+    },
+    {
+      "name": "Tom Felton",
+      "character": "Draco Malfoy",
+      "profilePath": "/etmtUBzJ1i1XJTLS6MkotJFE1se.jpg"
+    },
+    {
+      "name": "Alan Rickman",
+      "character": "Severus Snape",
+      "profilePath": "/1EearzPgXkmYFKvECfWNrctIFT9.jpg"
+    },
+    {
+      "name": "Robbie Coltrane",
+      "character": "Hagrid",
+      "profilePath": "/kK4YIz7SUdhbPndApdi12CsZ43K.jpg"
+    },
+    {
+      "name": "Maggie Smith",
+      "character": "Professor McGonagall",
+      "profilePath": "/hjoWy2WB7RayROumynH3wuCa9aL.jpg"
+    },
+    {
+      "name": "Richard Griffiths",
+      "character": "Uncle Vernon Dursley",
+      "profilePath": "/j4dwpPT91cRkx0yMGu76jORKNfX.jpg"
+    },
+    {
+      "name": "Ian Hart",
+      "character": "Professor Quirrell / Voldemort (voice)",
+      "profilePath": "/xMC8aPDwhEZcjRHEFcgytSr3BzM.jpg"
+    },
+    {
+      "name": "Fiona Shaw",
+      "character": "Aunt Petunia Dursley",
+      "profilePath": "/8X7fZybxtwh2nTvYk6kjRYo9RIY.jpg"
+    },
+    {
+      "name": "John Hurt",
+      "character": "Mr Ollivander",
+      "profilePath": "/bjNSzt1d7uK3q5PbtFXUJrRt4qg.jpg"
+    }
+  ],
+  "director": "Chris Columbus",
+  "posterUrl": "https://image.tmdb.org/t/p//w780/4rtsbE9aQ1qw4gv7yYwaNYfWFoS.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p//w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/original/n7Pj4doQ1yfElCiGTGFTvzoQkpf.png",
+  "thumbnailUrl": null,
+  "trailerUrl": null,
+  "videoUrl": "https://media.githubusercontent.com/media/FelipeAurane/one-videos/main/movies/movie-671/video.mp4",
+  "enabled": true,
+  "season": null,
+  "episode": null,
+  "sources": [
+    {
+      "id": "source-1",
+      "name": "Servidor 01",
+      "type": "mp4",
+      "url": "https://media.githubusercontent.com/media/FelipeAurane/one-videos/main/movies/movie-671/video.mp4",
+      "priority": 1,
+      "enabled": true,
+      "usage": "production",
+      "status": "AVAILABLE",
+      "provider": "git-lfs",
+      "mimeType": "application/octet-stream",
+      "size": 662724336
+    }
+  ],
+  "technical": {
+    "size": 662724336,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 9141.367807,
+    "videoCodec": "h264",
+    "width": 480,
+    "height": 350,
+    "audio": [
+      {
+        "codec": "aac",
+        "language": "und"
+      }
+    ],
+    "subtitles": []
+  },
+  "mediaProvider": "git-lfs",
+  "mediaMimeType": "application/octet-stream",
+  "mediaSize": 662724336,
+  "sha256": "b82950d74fb72a4ad7a756baef27ae6319dc6f745e3608540b3edd2aedd7e63f"
+}
