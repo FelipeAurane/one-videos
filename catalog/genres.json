@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "genres": [
+    {
+      "id": 12,
+      "name": "Aventura",
+      "mediaType": "movie",
+      "mediaIds": [
+        "movie-671"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Fantasia",
+      "mediaType": "movie",
+      "mediaIds": [
+        "movie-671"
+      ]
+    }
+  ]
+}
