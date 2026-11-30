@@ -2,15 +2,6 @@
   "schemaVersion": 2,
   "titles": [
     {
-      "id": "videos/harry-potter.mp4",
-      "video": "videos/harry-potter.mp4",
-      "title": "Harry Potter e a Pedra Filosofal",
-      "type": "Filme",
-      "year": 2001,
-      "description": "Harry descobre o mundo da magia e inicia seu primeiro ano em Hogwarts.",
-      "poster": "videos/harry-potter-cover.jpg"
-    },
-    {
       "id": "movie-671",
       "mediaId": "movie-671",
       "title": "Harry Potter e a Pedra Filosofal",
