@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "titles": [
     {
       "id": "videos/harry-potter.mp4",
@@ -9,6 +9,114 @@
       "year": 2001,
       "description": "Harry descobre o mundo da magia e inicia seu primeiro ano em Hogwarts.",
       "poster": "videos/harry-potter-cover.jpg"
+    },
+    {
+      "id": "movie-671",
+      "mediaId": "movie-671",
+      "title": "Harry Potter e a Pedra Filosofal",
+      "type": "movie",
+      "year": 2001,
+      "description": "Harry Potter é um garoto órfão que vive infeliz com seus tios, os Dursley. Em seu aniversário de 11 anos ele recebe uma carta que mudará sua vida: um convite para ingressar em Hogwarts, uma Escola de Magia e Bruxaria.",
+      "poster": "https://image.tmdb.org/t/p//w780/4rtsbE9aQ1qw4gv7yYwaNYfWFoS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p//w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "logoUrl": "https://image.tmdb.org/t/p/original/n7Pj4doQ1yfElCiGTGFTvzoQkpf.png",
+      "thumbnailUrl": null,
+      "videoUrl": "https://media.githubusercontent.com/media/FelipeAurane/one-videos/main/movies/movie-671/video.mp4",
+      "enabled": true,
+      "tmdbId": 671,
+      "genres": [
+        {
+          "id": 12,
+          "name": "Aventura"
+        },
+        {
+          "id": 14,
+          "name": "Fantasia"
+        }
+      ],
+      "collection": null,
+      "cast": [
+        {
+          "name": "Daniel Radcliffe",
+          "character": "Harry Potter",
+          "profilePath": "/uUFfo8RANo7tuckB6AZAnESne55.jpg"
+        },
+        {
+          "name": "Rupert Grint",
+          "character": "Ron Weasley",
+          "profilePath": "/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
+        },
+        {
+          "name": "Emma Watson",
+          "character": "Hermione Granger",
+          "profilePath": "/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
+        },
+        {
+          "name": "Richard Harris",
+          "character": "Albus Dumbledore",
+          "profilePath": "/oJIS8QUOCfLUhsfK7kROkLHVyJh.jpg"
+        },
+        {
+          "name": "Tom Felton",
+          "character": "Draco Malfoy",
+          "profilePath": "/etmtUBzJ1i1XJTLS6MkotJFE1se.jpg"
+        },
+        {
+          "name": "Alan Rickman",
+          "character": "Severus Snape",
+          "profilePath": "/1EearzPgXkmYFKvECfWNrctIFT9.jpg"
+        },
+        {
+          "name": "Robbie Coltrane",
+          "character": "Hagrid",
+          "profilePath": "/kK4YIz7SUdhbPndApdi12CsZ43K.jpg"
+        },
+        {
+          "name": "Maggie Smith",
+          "character": "Professor McGonagall",
+          "profilePath": "/hjoWy2WB7RayROumynH3wuCa9aL.jpg"
+        },
+        {
+          "name": "Richard Griffiths",
+          "character": "Uncle Vernon Dursley",
+          "profilePath": "/j4dwpPT91cRkx0yMGu76jORKNfX.jpg"
+        },
+        {
+          "name": "Ian Hart",
+          "character": "Professor Quirrell / Voldemort (voice)",
+          "profilePath": "/xMC8aPDwhEZcjRHEFcgytSr3BzM.jpg"
+        },
+        {
+          "name": "Fiona Shaw",
+          "character": "Aunt Petunia Dursley",
+          "profilePath": "/8X7fZybxtwh2nTvYk6kjRYo9RIY.jpg"
+        },
+        {
+          "name": "John Hurt",
+          "character": "Mr Ollivander",
+          "profilePath": "/bjNSzt1d7uK3q5PbtFXUJrRt4qg.jpg"
+        }
+      ],
+      "rating": 7.9,
+      "brRating": "10",
+      "trailerUrl": null,
+      "season": null,
+      "episode": null,
+      "sources": [
+        {
+          "id": "source-1",
+          "name": "Servidor 01",
+          "type": "mp4",
+          "url": "https://media.githubusercontent.com/media/FelipeAurane/one-videos/main/movies/movie-671/video.mp4",
+          "priority": 1,
+          "enabled": true,
+          "usage": "production",
+          "status": "AVAILABLE",
+          "provider": "git-lfs",
+          "mimeType": "application/octet-stream",
+          "size": 662724336
+        }
+      ]
     }
   ]
 }
