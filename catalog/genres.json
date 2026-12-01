@@ -16,6 +16,14 @@
       "mediaIds": [
         "movie-671"
       ]
+    },
+    {
+      "id": 18,
+      "name": "Drama",
+      "mediaType": "movie",
+      "mediaIds": [
+        "movie-1480665"
+      ]
     }
   ]
 }
