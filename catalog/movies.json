@@ -108,6 +108,110 @@
           "size": 662724336
         }
       ]
+    },
+    {
+      "id": "movie-1480665",
+      "mediaId": "movie-1480665",
+      "title": "Quasímodo: A Alma de Paris",
+      "type": "movie",
+      "year": 2026,
+      "description": "Enquanto a cólera ameaça devastar a cidade de Paris em 1830, um corcunda é caçado para experimentos médicos e fica dividido entre o caos político e um amor impossível.",
+      "poster": "https://image.tmdb.org/t/p//w780/gs5gsFA8FN9Oxur6utsCwjVDh78.jpg",
+      "backdrop": "https://image.tmdb.org/t/p//w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "logoUrl": "https://image.tmdb.org/t/p/original/5QCJjA9MLmQWWNhO5FeJomPRcm6.png",
+      "thumbnailUrl": null,
+      "videoUrl": "http://192.168.1.101:8790/media/movie-1480665/video.mp4",
+      "enabled": true,
+      "tmdbId": 1480665,
+      "genres": [
+        {
+          "id": 18,
+          "name": "Drama"
+        }
+      ],
+      "collection": null,
+      "cast": [
+        {
+          "name": "Vincent Cassel",
+          "character": "Quasimodo",
+          "profilePath": "/ivUQfhn5olOmR5hthN8C8GThBV4.jpg"
+        },
+        {
+          "name": "Karim Leklou",
+          "character": "Coco-Lacour",
+          "profilePath": "/bgOpQ2WAwvxLFoRYFsPRAT0esAh.jpg"
+        },
+        {
+          "name": "Daphné Patakia",
+          "character": "Agnès / Esméralda",
+          "profilePath": "/vpk284xJs2TfPvA1BLrfOpiZ3oX.jpg"
+        },
+        {
+          "name": "Benjamin Voisin",
+          "character": "Doctor Gaspard de Tournier de Vaillac",
+          "profilePath": "/oe37Uv6isNH7p9uwGunQj11Iy4R.jpg"
+        },
+        {
+          "name": "Noémie Lvovsky",
+          "character": "Camille Rewinds",
+          "profilePath": "/rCAE48eQMBRxLGksTdbjTjeiPbP.jpg"
+        },
+        {
+          "name": "Sébastien Pouderoux",
+          "character": "D'Artagnan",
+          "profilePath": "/3TOhTuoDJMQJQ8GYL0Y9dVvqSAW.jpg"
+        },
+        {
+          "name": "Eli Nachmani",
+          "character": "Gavroche",
+          "profilePath": null
+        },
+        {
+          "name": "Alexis Rosenstiehl",
+          "character": "Armel",
+          "profilePath": "/lSa63zKMIJurglCQv7SASzZled4.jpg"
+        },
+        {
+          "name": "Julie Nicola",
+          "character": "Lucienne",
+          "profilePath": null
+        },
+        {
+          "name": "Olivier Bayart",
+          "character": "Le Bourgeois",
+          "profilePath": "/zRFdUHdKW5Jw3WBzItLBHYCkIYE.jpg"
+        },
+        {
+          "name": "Quentin D'Hainaut",
+          "character": "Le Carrier",
+          "profilePath": "/355IjF5LitXkTGQUZ4nl3yNaGcN.jpg"
+        },
+        {
+          "name": "Loly Toublanc",
+          "character": "Bonne sœur",
+          "profilePath": "/dD6m8b3zEbGSSAFSdCpBgsceC1L.jpg"
+        }
+      ],
+      "rating": 6.4,
+      "brRating": "16",
+      "trailerUrl": "https://www.youtube.com/watch?v=ybAyHq1-EtY",
+      "season": null,
+      "episode": null,
+      "sources": [
+        {
+          "id": "source-1",
+          "name": "Servidor 01",
+          "type": "mp4",
+          "url": "http://192.168.1.101:8790/media/movie-1480665/video.mp4",
+          "priority": 1,
+          "enabled": true,
+          "usage": "production",
+          "status": "AVAILABLE",
+          "provider": "lan",
+          "mimeType": "video/mp4",
+          "size": 144703536
+        }
+      ]
     }
   ]
 }
