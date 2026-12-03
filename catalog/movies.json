@@ -120,7 +120,7 @@
       "backdrop": "https://image.tmdb.org/t/p//w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
       "logoUrl": "https://image.tmdb.org/t/p/original/5QCJjA9MLmQWWNhO5FeJomPRcm6.png",
       "thumbnailUrl": null,
-      "videoUrl": "http://192.168.1.101:8790/media/movie-1480665/video.mp4",
+      "videoUrl": "http://192.168.1.102:8790/media/movie-1480665/video.mp4",
       "enabled": true,
       "tmdbId": 1480665,
       "genres": [
@@ -197,21 +197,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=ybAyHq1-EtY",
       "season": null,
       "episode": null,
-      "sources": [
-        {
-          "id": "source-1",
-          "name": "Servidor 01",
-          "type": "mp4",
-          "url": "http://192.168.1.101:8790/media/movie-1480665/video.mp4",
-          "priority": 1,
-          "enabled": true,
-          "usage": "production",
-          "status": "AVAILABLE",
-          "provider": "lan",
-          "mimeType": "video/mp4",
-          "size": 144703536
-        }
-      ]
+      "sources": []
     }
   ]
 }
