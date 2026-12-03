@@ -197,7 +197,21 @@
       "trailerUrl": "https://www.youtube.com/watch?v=ybAyHq1-EtY",
       "season": null,
       "episode": null,
-      "sources": []
+      "sources": [
+        {
+          "id": "source-1",
+          "name": "Servidor local (PC)",
+          "type": "mp4",
+          "url": "http://192.168.1.102:8790/media/movie-1480665/video.mp4",
+          "priority": 10,
+          "enabled": true,
+          "usage": "production",
+          "status": "AVAILABLE",
+          "provider": "lan",
+          "mimeType": "video/mp4",
+          "size": 2362703827
+        }
+      ]
     }
   ]
 }
