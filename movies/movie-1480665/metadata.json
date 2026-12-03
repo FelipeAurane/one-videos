@@ -85,55 +85,32 @@
   "logoUrl": "https://image.tmdb.org/t/p/original/5QCJjA9MLmQWWNhO5FeJomPRcm6.png",
   "thumbnailUrl": null,
   "trailerUrl": "https://www.youtube.com/watch?v=ybAyHq1-EtY",
-  "videoUrl": "http://192.168.1.101:8790/media/movie-1480665/video.mp4",
+  "videoUrl": "http://192.168.1.102:8790/media/movie-1480665/video.mp4",
   "enabled": true,
   "season": null,
   "episode": null,
-  "sources": [
-    {
-      "id": "source-1",
-      "name": "Servidor 01",
-      "type": "mp4",
-      "url": "http://192.168.1.101:8790/media/movie-1480665/video.mp4",
-      "priority": 1,
-      "enabled": true,
-      "usage": "production",
-      "status": "AVAILABLE",
-      "provider": "lan",
-      "mimeType": "video/mp4",
-      "size": 144703536
-    }
-  ],
+  "sources": [],
   "technical": {
-    "size": 3080716288,
-    "format": "matroska,webm",
-    "duration": 6374.72,
+    "size": 2362703827,
+    "format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": 6370.24,
     "videoCodec": "h264",
     "width": 1920,
     "height": 1080,
     "audio": [
       {
-        "codec": "eac3",
+        "codec": "aac",
         "language": "por"
       },
       {
-        "codec": "eac3",
+        "codec": "aac",
         "language": "fre"
       }
     ],
-    "subtitles": [
-      {
-        "codec": "subrip",
-        "language": "por"
-      },
-      {
-        "codec": "subrip",
-        "language": "por"
-      }
-    ]
+    "subtitles": []
   },
   "mediaProvider": "lan",
   "mediaMimeType": "video/mp4",
-  "mediaSize": 144703536,
-  "sha256": "b3554491ad37123d092932ff67d442f8c536f91f35573b2d3dfe9900e239076e"
+  "mediaSize": 2362703827,
+  "sha256": "3e7a0579d61479668cf6892706227357ef45fa187fe5f25e13c4557962f4d712"
 }
